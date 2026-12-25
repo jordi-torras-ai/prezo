@@ -1,0 +1,288 @@
+@font-face {
+  font-family: "Inter";
+  src: url("assets/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #000000;
+  --slide: #000000;
+  --surface: #101010;
+  --ink: #ffffff;
+  --muted: #929292;
+  --accent: #eb0028;
+  --line: #282828;
+  --wash: rgba(235, 0, 40, .06);
+}
+
+html, body, button, .slot, .slot h3, .slide h1 {
+  font-family: "Inter", Arial, sans-serif;
+}
+.slide {
+  border: 1px solid #282828;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 54px 64px;
+}
+.slide::before { display: none; }
+.slide h1 { font-weight: 780; letter-spacing: -1.6px; }
+.slide .slot { font-size: 38px; line-height: 1.4; }
+.image-block figcaption { display: none; }
+.image-block img { border-radius: 0; }
+[data-attention] { border-radius: 0; outline-width: 2px; outline-offset: 10px; }
+
+#cover .eyebrow { display: none; }
+#cover .cover-title, #cover .cover-title.long {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 470px;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -18px;
+  max-width: 5800px;
+}
+#cover .cover-subtitle {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 95px;
+  font-weight: 480;
+  line-height: 1.45;
+  white-space: pre-line;
+  margin-top: 100px;
+}
+#cover .cover-rule { background: #eb0028; width: 240px; height: 10px; }
+
+/* Preserve the original PNG logo and crop only its transparent padding. */
+#presentation-logo { width: 220px; height: 48px; object-fit: cover; }
+
+.ted-statement-copy {
+  position: absolute;
+  inset: 80px 130px;
+  max-height: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.ted-statement-copy p {
+  font-size: 78px;
+  line-height: 1.14;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.slide h1.ted-image-label {
+  position: absolute;
+  top: 27px;
+  left: 42px;
+  right: 42px;
+  margin: 0;
+  color: #9a9a9a;
+  font-size: 19px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.ted-picture {
+  position: absolute;
+  inset: 78px 40px 44px;
+  display: grid;
+  align-items: center;
+  max-height: none;
+}
+.ted-picture figure { width: 100%; }
+.ted-picture img { max-height: 735px; }
+#slide-earlier-work .ted-picture { inset: 44px 20px 10px; }
+#slide-earlier-work .ted-picture img { height: 842px; max-height: 842px; }
+
+.slide h1.ted-pair-title, .slide h1.ted-calculation-title {
+  font-size: 78px;
+  line-height: 1.1;
+  margin: 0 0 34px;
+}
+.ted-pair-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; height: 640px; align-items: center; }
+.ted-pair-grid img { max-height: 600px; }
+
+.ted-calculation-context { margin-bottom: 84px; }
+.ted-calculation-context p { font-size: 43px; }
+.ted-calculation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+.ted-calculation-grid h3 { font-size: 52px; font-weight: 740; margin: 0 0 28px; }
+.ted-calculation-grid p { font-size: 43px; font-variant-numeric: tabular-nums; }
+.ted-calculation-grid strong { display: block; font-size: 63px; margin-top: 16px; font-weight: 750; }
+
+.slide h1.ted-content-title { font-size: 78px; line-height: 1.1; margin: 0 0 44px; }
+.slide.layout-ted-multitask { padding: 0; }
+.ted-multitask-grid { display: grid; grid-template-columns: 43% 57%; height: 100%; }
+.ted-multitask-copy { min-width: 0; padding: 54px 24px 54px 64px; display: flex; flex-direction: column; }
+.ted-multitask-points { flex: 1; display: flex; align-items: center; max-height: none; }
+.ted-multitask-points ul { padding-left: 28px; }
+.ted-multitask-points li { margin-bottom: 26px; }
+.ted-multitask-points .bullet-content { font-size: 28px; line-height: 1.4; color: #bcbcbc; }
+.ted-multitask-points strong { display: block; font-size: 36px; line-height: 1.15; color: #fff; margin-bottom: 7px; }
+.ted-multitask-picture, .ted-multitask-picture figure, .ted-multitask-picture .image-surface { height: 100%; width: 100%; max-height: none; }
+.ted-multitask-picture img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: 61% center; }
+.slide h1.ted-value-title { max-width: 1200px; font-size: 76px; margin-bottom: 120px; }
+.ted-value-steps ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 96px; list-style: none; padding: 0; }
+.ted-value-steps li { padding: 0; margin: 0; position: relative; }
+.ted-value-steps .bullet-content { font-size: 36px; line-height: 1.4; color: #c4c4c4; }
+.ted-value-steps strong { display: block; color: #eb0028; font-size: 68px; font-weight: 780; letter-spacing: -2px; margin-bottom: 28px; }
+.ted-value-steps li:not(:last-child)::after { content: '→'; position: absolute; right: -72px; top: 6px; color: #777; font-size: 48px; }
+.ted-value-formula { position: absolute; left: 64px; right: 64px; bottom: 64px; height: 160px; }
+.ted-value-formula img { width: 100%; height: auto; max-height: 160px; }
+
+.slide.layout-ted-understanding { padding: 0; }
+.ted-understanding-grid { display: grid; grid-template-columns: 60% 40%; height: 100%; }
+.ted-understanding-copy { min-width: 0; padding: 54px 48px 54px 64px; display: flex; flex-direction: column; }
+.ted-ai-message { max-height: none; border-left: 4px solid #eb0028; padding-left: 28px; }
+.ted-ai-message p { font-size: 35px; line-height: 1.48; color: #d0d0d0; }
+.ted-ai-question { margin-top: auto; padding-top: 32px; }
+.ted-ai-question p { font-size: 43px; line-height: 1.2; font-weight: 740; }
+.ted-confused-picture, .ted-confused-picture figure, .ted-confused-picture .image-surface { height: 100%; width: 100%; max-height: none; overflow: hidden; }
+.ted-confused-picture img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: center; }
+.ted-learning-points { max-width: 1360px; max-height: none; padding-bottom: 12px; }
+.ted-learning-points ul { padding-left: 32px; }
+.ted-learning-points li { margin-bottom: 28px; }
+.ted-learning-points .bullet-content { font-size: 31px; line-height: 1.38; color: #bcbcbc; }
+.ted-learning-points strong { display: block; color: #fff; font-size: 38px; line-height: 1.15; margin-bottom: 8px; }
+.ted-learning-points li:last-child { margin-top: 36px; }
+.ted-learning-points li:last-child strong { color: #eb0028; }
+
+.slide.layout-ted-slop { padding: 0; }
+.ted-slop-picture { position: absolute; top: 0; left: 0; right: 0; height: 680px; max-height: none; }
+.ted-slop-picture figure, .ted-slop-picture .image-surface { width: 100%; height: 100%; }
+.ted-slop-picture img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: center top; }
+.ted-slop-picture::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.72), transparent 35%, transparent 85%, #000); pointer-events: none; }
+.slide h1.ted-slop-title { position: absolute; left: 64px; top: 40px; margin: 0; font-size: 78px; line-height: 1.1; }
+.ted-slop-boxes { position: absolute; left: 44px; right: 44px; top: 700px; bottom: 24px; max-height: none; }
+.ted-slop-boxes ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; height: 100%; list-style: none; padding: 0; }
+.ted-slop-boxes li { padding: 0; margin: 0; min-width: 0; }
+.ted-slop-boxes .bullet-content { height: 100%; padding: 12px 14px; border: 1px solid #363636; border-top: 3px solid #eb0028; background: #101010; color: #c4c4c4; font-size: 20px; line-height: 1.25; }
+.ted-slop-boxes strong { display: block; color: #fff; font-size: 24px; line-height: 1.1; margin-bottom: 10px; }
+
+.slide.layout-ted-boxes-image { padding: 0; }
+.layout-ted-boxes-image .ted-slop-boxes { top: 24px; bottom: auto; height: 176px; }
+.layout-ted-boxes-image .ted-slop-picture { top: 220px; bottom: 0; height: auto; }
+.layout-ted-boxes-image .ted-slop-picture::after { background: linear-gradient(180deg, #000, transparent 15%, transparent 68%, rgba(0,0,0,.88)); }
+.layout-ted-boxes-image h1.ted-slop-title { top: auto; bottom: 40px; }
+
+.slide.layout-ted-modes { padding: 0; }
+.slide h1.ted-modes-title { position: absolute; top: 26px; left: 64px; right: 64px; font-size: 66px; line-height: 1.1; margin: 0; }
+.ted-modes-picture { position: absolute; top: 112px; left: 140px; right: 140px; height: 500px; max-height: none; display: grid; place-items: center; }
+.ted-modes-picture figure { width: 100%; }
+.ted-modes-picture img { max-height: 500px; }
+.ted-modes-boxes { position: absolute; top: 630px; left: 64px; right: 64px; height: 194px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.ted-mode-box { padding: 16px 24px; border: 1px solid #383838; border-top: 3px solid #eb0028; background: #101010; max-height: none; }
+.ted-mode-box h3 { color: #fff; font-size: 35px; font-weight: 740; margin: 0 0 12px; }
+.ted-mode-box ul { padding-left: 24px; }
+.ted-mode-box li { font-size: 22px; line-height: 1.35; color: #c4c4c4; padding-left: 0; margin-bottom: 4px; }
+.ted-mode-box strong { color: #fff; }
+.ted-modes-takeaway { position: absolute; left: 64px; right: 64px; bottom: 20px; text-align: center; }
+.ted-modes-takeaway p { font-size: 31px; line-height: 1.25; margin: 0; }
+
+.ted-thanks { position: absolute; inset: 80px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.slide .ted-thanks h1 { font-size: 150px; line-height: 1.1; margin: 0 0 72px; }
+.ted-thanks .slot { font-size: 48px; line-height: 1.35; }
+.ted-thanks p { margin: 0 0 22px; }
+.ted-thanks a { color: #eb0028; text-decoration: none; }
+
+.controls { background: #050505; border-color: #1d1d1d; }
+.controls button { color: #737373; }
+.controls button:hover:not(:disabled) { color: #ffffff; background: #151515; border-color: #353535; }
+
+/* Embedded font license, retained in the standalone HTML export.
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION AND CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+*/

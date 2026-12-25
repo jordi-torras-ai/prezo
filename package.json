@@ -1,0 +1,21 @@
+{
+  "name": "prezo-canvas",
+  "version": "0.1.0",
+  "description": "Portable Markdown presentations on a zoomable HTML canvas",
+  "type": "module",
+  "bin": { "prezo": "dist/cli.js" },
+  "files": ["dist", "src/player", "src/geometry.ts", "src/types.ts", "templates", "README.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "demo": "npm run tedx",
+    "tedx": "npm run build && node dist/cli.js build examples/tedx-esade-2026",
+    "examples": "npm run tedx"
+  },
+  "dependencies": { "esbuild": "^0.25.0", "linkedom": "^0.18.0", "marked": "^17.0.0", "sanitize-html": "^2.17.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "@types/sanitize-html": "^2.16.0", "typescript": "^5.9.0" },
+  "license": "MIT"
+}

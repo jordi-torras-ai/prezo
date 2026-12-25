@@ -1,0 +1,5 @@
+# What remains uniquely human?
+
+## main
+
+WHAT REMAINS UNIQUELY HUMAN IN AN AGE OF AUTOMATION AND TECHNOLOGY?

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/
+.DS_Store
+*.tgz
+.playwright-cli/
+
+# Keep local presentations out of this public project.
+/presentations/
+/examples/*
+!/examples/tedx-esade-2026/

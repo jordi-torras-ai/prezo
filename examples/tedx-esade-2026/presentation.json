@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "title": "What’s Worth Learning in the Age of AI",
+  "subtitle": "Jordi Torras\nCEO & Founder, Guanta.ai\nTEDxEsade 2026",
+  "theme": "midnight",
+  "branding": false,
+  "logo": {
+    "src": "assets/tedx-esade.png",
+    "alt": "TEDxEsade",
+    "position": "bottom-right",
+    "width": 220,
+    "margin": 18
+  },
+  "background": {
+    "pattern": "none",
+    "mode": "fixed"
+  },
+  "transition": {
+    "duration": 1500,
+    "contextPause": 180,
+    "betweenDetails": "direct"
+  },
+  "templates": {
+    "ted-statement": {
+      "file": "templates/statement.html",
+      "slots": [
+        "main"
+      ]
+    },
+    "ted-image": {
+      "file": "templates/image.html",
+      "slots": [
+        "main"
+      ]
+    },
+    "ted-calculation": {
+      "file": "templates/calculation.html",
+      "slots": [
+        "context",
+        "main",
+        "aside"
+      ]
+    },
+    "ted-multitask": {
+      "file": "templates/multitask.html",
+      "slots": [
+        "main",
+        "aside"
+      ]
+    },
+    "ted-value": {
+      "file": "templates/value.html",
+      "slots": [
+        "main",
+        "formula"
+      ]
+    },
+    "ted-understanding": {
+      "file": "templates/understanding.html",
+      "slots": [
+        "main",
+        "question",
+        "aside"
+      ]
+    },
+    "ted-learning": {
+      "file": "templates/learning.html",
+      "slots": [
+        "main"
+      ]
+    },
+    "ted-slop": {
+      "file": "templates/slop.html",
+      "slots": [
+        "main",
+        "aside"
+      ]
+    },
+    "ted-boxes-image": {
+      "file": "templates/slop.html",
+      "slots": [
+        "main",
+        "aside"
+      ]
+    },
+    "ted-modes": {
+      "file": "templates/modes.html",
+      "slots": [
+        "image",
+        "cyborg",
+        "centaur",
+        "takeaway"
+      ]
+    },
+    "ted-thank-you": {
+      "file": "templates/thank-you.html",
+      "slots": [
+        "main"
+      ]
+    }
+  },
+  "slides": [
+    {
+      "id": "uniquely-human",
+      "source": "slides/01-uniquely-human.md",
+      "template": "ted-statement",
+      "frame": {
+        "x": -4200,
+        "y": 1050,
+        "width": 1600,
+        "height": 900,
+        "rotation": -6
+      },
+      "attention": []
+    },
+    {
+      "id": "earlier-work",
+      "source": "slides/02-earlier-work.md",
+      "template": "ted-image",
+      "frame": {
+        "x": -2100,
+        "y": 1250,
+        "width": 1600,
+        "height": 900,
+        "rotation": -2
+      },
+      "imageAreas": {
+        "main-1": [
+          {
+            "id": "typewriter",
+            "label": "The typewriter",
+            "x": 1,
+            "y": 74,
+            "width": 35,
+            "height": 23
+          },
+          {
+            "id": "desktop-right",
+            "label": "The right side of the desktop",
+            "x": 53,
+            "y": 68,
+            "width": 43,
+            "height": 27
+          }
+        ]
+      },
+      "attention": [
+        "main-1:typewriter",
+        "main-1:desktop-right"
+      ]
+    },
+    {
+      "id": "vat",
+      "source": "slides/03-vat.md",
+      "template": "ted-calculation",
+      "frame": {
+        "x": 0,
+        "y": 1000,
+        "width": 1600,
+        "height": 900,
+        "rotation": 3
+      }
+    },
+    {
+      "id": "learning-question",
+      "source": "slides/09-learning-question.md",
+      "template": "ted-statement",
+      "frame": {
+        "x": 2100,
+        "y": 1250,
+        "width": 1600,
+        "height": 900,
+        "rotation": -6
+      },
+      "attention": []
+    },
+    {
+      "id": "business-system",
+      "source": "slides/08-business-system.md",
+      "template": "ted-image",
+      "frame": {
+        "x": 4200,
+        "y": 1050,
+        "width": 1600,
+        "height": 900,
+        "rotation": 0
+      },
+      "attention": [
+        "main-1"
+      ]
+    },
+    {
+      "id": "build",
+      "source": "slides/10-build.md",
+      "template": "ted-image",
+      "frame": {
+        "x": -4200,
+        "y": 2750,
+        "width": 1600,
+        "height": 900,
+        "rotation": -6
+      },
+      "imageAreas": {
+        "main-1": [
+          {
+            "id": "context",
+            "label": "Context",
+            "x": 4,
+            "y": 33,
+            "width": 13,
+            "height": 20
+          },
+          {
+            "id": "questions",
+            "label": "Questions",
+            "x": 19,
+            "y": 54,
+            "width": 12,
+            "height": 16
+          },
+          {
+            "id": "plan",
+            "label": "Plan",
+            "x": 36,
+            "y": 72,
+            "width": 30,
+            "height": 26
+          },
+          {
+            "id": "build",
+            "label": "Build",
+            "x": 78,
+            "y": 49,
+            "width": 13,
+            "height": 26
+          },
+          {
+            "id": "castle",
+            "label": "The finished sandcastle",
+            "x": 54,
+            "y": 41,
+            "width": 22,
+            "height": 28
+          }
+        ]
+      },
+      "attention": [
+        "main-1:context",
+        "main-1:questions",
+        "main-1:plan",
+        "main-1:build",
+        "main-1:castle"
+      ]
+    },
+    {
+      "id": "value",
+      "source": "slides/12-value.md",
+      "template": "ted-value",
+      "frame": {
+        "x": -2100,
+        "y": 2800,
+        "width": 1600,
+        "height": 900,
+        "rotation": 4
+      },
+      "attention": [
+        "main-1",
+        "main-2",
+        "main-3",
+        "formula-1"
+      ]
+    },
+    {
+      "id": "multitask",
+      "source": "slides/11-multitask.md",
+      "template": "ted-multitask",
+      "frame": {
+        "x": 0,
+        "y": 2750,
+        "width": 1600,
+        "height": 900,
+        "rotation": -2
+      },
+      "attention": [
+        "main-1",
+        "main-2",
+        "main-3",
+        "main-4",
+        "main-5"
+      ]
+    },
+    {
+      "id": "understanding",
+      "source": "slides/13-understanding.md",
+      "template": "ted-understanding",
+      "frame": {
+        "x": 2100,
+        "y": 2800,
+        "width": 1600,
+        "height": 900,
+        "rotation": -2
+      },
+      "attention": [
+        "main-1",
+        "question-1"
+      ]
+    },
+    {
+      "id": "learn-while-building",
+      "source": "slides/14-learn-while-building.md",
+      "template": "ted-learning",
+      "frame": {
+        "x": 4200,
+        "y": 2750,
+        "width": 1600,
+        "height": 900,
+        "rotation": 5
+      },
+      "attention": [
+        "main-1",
+        "main-2",
+        "main-3",
+        "main-4",
+        "main-5"
+      ]
+    },
+    {
+      "id": "fight-ai-slop",
+      "source": "slides/15-fight-ai-slop.md",
+      "template": "ted-slop",
+      "frame": {
+        "x": -4200,
+        "y": 4500,
+        "width": 1600,
+        "height": 900,
+        "rotation": 5
+      },
+      "attention": [
+        "main-1",
+        "main-2",
+        "main-3",
+        "main-4",
+        "main-5"
+      ]
+    },
+    {
+      "id": "ai-limits",
+      "source": "slides/16-ai-limits.md",
+      "template": "ted-boxes-image",
+      "frame": {
+        "x": -2100,
+        "y": 4700,
+        "width": 1600,
+        "height": 900,
+        "rotation": -4
+      },
+      "imageAreas": {
+        "aside-1": [
+          {
+            "id": "crystal-ball-hand",
+            "label": "The woman's right hand above the crystal ball",
+            "x": 51,
+            "y": 35,
+            "width": 13,
+            "height": 19
+          }
+        ]
+      },
+      "attention": [
+        "main-1",
+        "main-2",
+        "main-3",
+        "main-4",
+        "main-5",
+        "aside-1:crystal-ball-hand"
+      ]
+    },
+    {
+      "id": "cyborgs-and-centaurs",
+      "source": "slides/17-cyborgs-and-centaurs.md",
+      "template": "ted-modes",
+      "frame": {
+        "x": 0,
+        "y": 4500,
+        "width": 1600,
+        "height": 900,
+        "rotation": 0
+      },
+      "imageAreas": {
+        "image-1": [
+          {
+            "id": "cyborg",
+            "label": "Cyborg: a human and AI thinking together",
+            "x": 26,
+            "y": 7,
+            "width": 14,
+            "height": 49
+          },
+          {
+            "id": "centaur",
+            "label": "Centaur: a clear division of work",
+            "x": 47,
+            "y": 2,
+            "width": 35,
+            "height": 94
+          }
+        ]
+      },
+      "attention": [
+        "image-1:cyborg",
+        "cyborg-box",
+        "image-1:centaur",
+        "centaur-box",
+        "takeaway-1"
+      ]
+    },
+    {
+      "id": "thank-you",
+      "source": "slides/18-thank-you.md",
+      "template": "ted-thank-you",
+      "frame": {
+        "x": 2100,
+        "y": 4700,
+        "width": 1600,
+        "height": 900,
+        "rotation": 0
+      },
+      "attention": []
+    }
+  ]
+}

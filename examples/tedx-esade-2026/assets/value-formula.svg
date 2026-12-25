@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="160" viewBox="0 0 1400 160" role="img" aria-labelledby="title desc">
+  <title id="title">Value = f(Time, Tokens, Judgment, Adoption)</title>
+  <desc id="desc">Value depends on human time, model tokens, judgment, and adoption.</desc>
+  <text x="700" y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" fill="#ffffff"><tspan fill="#eb0028" font-style="italic">Value</tspan><tspan> = </tspan><tspan font-style="italic">f</tspan><tspan>(Time, Tokens, Judgment, Adoption)</tspan></text>
+</svg>
